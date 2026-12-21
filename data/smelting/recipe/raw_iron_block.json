@@ -1,5 +1,5 @@
 {
-    "type": "smelting",
+    "type": "minecraft:smelting",
     "category": "blocks",
     "ingredient": "minecraft:raw_iron_block",
     "result": {

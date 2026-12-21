@@ -2,7 +2,7 @@
 	"result": {
 		"id": "minecraft:orange_stained_glass"
 	},
-	"type": "smelting",
+	"type": "minecraft:smelting",
 	"category": "blocks",
 	"ingredient": "minecraft:orange_concrete_powder",
 	"experience": 0.1,

@@ -2,7 +2,7 @@
 	"result": {
 		"id": "minecraft:white_stained_glass"
 	},
-	"type": "smelting",
+	"type": "minecraft:smelting",
 	"category": "blocks",
 	"ingredient": "minecraft:white_concrete_powder",
 	"experience": 0.1,

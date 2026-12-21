@@ -1,6 +1,6 @@
 {
     "group": "redyeing_stained_glass_pane",
-    "type": "crafting_shaped",
+    "type": "minecraft:crafting_shaped",
     "category": "building",
     "pattern": [
         "###",

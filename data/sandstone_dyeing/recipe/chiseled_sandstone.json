@@ -1,7 +1,7 @@
 {
 	"group": "sandstone_dyeing",
 	"category": "building",
-	"type": "crafting_shapeless",
+	"type": "minecraft:crafting_shapeless",
 	"ingredients": [
 		"minecraft:chiseled_red_sandstone",
 		"minecraft:yellow_dye"

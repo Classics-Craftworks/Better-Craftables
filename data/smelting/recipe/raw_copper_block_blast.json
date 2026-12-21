@@ -1,5 +1,5 @@
 {
-    "type": "blasting",
+    "type": "minecraft:blasting",
     "category": "blocks",
     "ingredient": "minecraft:raw_copper_block",
     "result": {

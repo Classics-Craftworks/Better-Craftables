@@ -2,7 +2,7 @@
 	"result": {
 		"id": "minecraft:pink_stained_glass"
 	},
-	"type": "smelting",
+	"type": "minecraft:smelting",
 	"category": "blocks",
 	"ingredient": "minecraft:pink_concrete_powder",
 	"experience": 0.1,
