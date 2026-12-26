@@ -11,7 +11,7 @@
             "conditions": {
                 "items": [
                     {
-                        "tag": "plant_dyeing:green_leaves"
+                        "items": "#plant_dyeing:green_leaves"
                     }
                 ]
             }
